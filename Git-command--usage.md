@@ -10,4 +10,7 @@ git push origin(remote name)  --delete issue183(branch name)
 git push origin   origin/issue183:issue183 (local branch/remote branch)
 
 
-3.
+3.roll back to your previous commit
+git reset <headhash>
+git add and commit
+git push -f
