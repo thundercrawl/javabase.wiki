@@ -29,3 +29,8 @@ $ git checkout -b foo   (1)
 $ git branch foo        (2)
 $ git tag foo           (3)
 https://git-scm.com/docs/git-checkout
+
+5.quick roll back a file
+git checkout <hash head> path to file
+git commit -a
+git push origin local:remote
