@@ -1,4 +1,4 @@
-git config --global/--local
+git config --global/--local  --list
 
 1.delete a branch
 ***
