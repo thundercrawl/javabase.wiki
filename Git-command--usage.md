@@ -1,3 +1,5 @@
+git config --global/--local
+
 1.delete a branch
 ***
 
