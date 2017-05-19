@@ -36,3 +36,10 @@ https://git-scm.com/docs/git-checkout
 git checkout <hash head> path to file
 git commit -a
 git push origin local:remote
+
+6.git conflict solve
+--list all conflicts
+ git diff --name-only --diff-filter=U
+---handle it on text editor like eclipse
+---solve the conflict git
+git add pathtofile
